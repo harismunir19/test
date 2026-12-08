@@ -1,0 +1,24 @@
+﻿# STM32CubeIDE generated build output
+Debug/
+Release/
+build/
+cmake-build-*/
+
+# Compiled output
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.lst
+*.su
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# IDE workspace metadata (project configuration is preserved)
+.metadata/
